@@ -1,0 +1,3 @@
+phones: [AA, AA*, AAI, AAY, AE, AO, B, BS, CH, CHS, D, DD, DDS, DS, EA, EH, EH*, EHU,
+  EHY, G, GS, HH, IH, JH, JHS, K, KS, L, M, N, NG, OI, OO, OO*, OU, P, PS, R, RH,
+  S, SH, T, TS, TT, TTS, UH, W, Y, Z]

@@ -1,0 +1,20 @@
+
+
+Requirements: 
+- python (use Miniconda/Anaconda; it gives prompt on Windows too)
+- mfa
+- ffmpeg
+
+### For Linux, run these two steps: 
+
+
+STEP #1. 
+$ bash run_step_1_dictionary.sh
+
+[This script creates a temporary dictionary and an OOV file (when found); be sure to inspect and manually correct these two files before moving to the next step.]
+
+
+
+STEP #2. 
+$ bash run_step_2_alignment.sh
+[This script will perform the alignment and give you the final output TextGrids.]
